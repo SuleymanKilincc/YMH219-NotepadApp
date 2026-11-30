@@ -76,7 +76,8 @@ namespace NotepadApp
                         DurumYaz("Kayıt dosyası bozuk, boş not defteriyle başlandı.");
                         MessageBox.Show(
                             "Kayıt dosyası okunamadı (JSON biçimi bozuk).\n\n" +
-                            $"Eski dosyanın yedeği alındı:\n{_depo.BozukDosyaYedegi}",
+                            "Eski dosyanın yedeği, kayıt klasöründe şu adla alındı:\n" +
+                            Path.GetFileName(_depo.BozukDosyaYedegi),
                             "Dosya bozuk", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         break;
                 }
